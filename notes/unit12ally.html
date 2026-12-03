@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A11y</title>
+    <style>
+        .skip {
+            background-color: orange;
+            padding: 8px;
+            border: 2px solid black;
+            position: absolute; /* positions relative to top left of viewport */
+            left: -999px; /* pushes item off screen */
+            top: 10px;
+        }
+        .skip:focus { /* focus is when its tabbed to */
+            left: 10px;
+        }
+        body {
+        font-family: "Spectral", serif;
+        font-weight: 400;
+        font-style: normal;
+        }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,200;1,300;1,400;1,500;1,600;1,700;1,800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <h1>Accessibility</h1>
+
+    <a href="#skip" class="skip">Skip to Content</a>
+
+    <nav>
+        <a href="http:www.amazon.com" tabindex="3">Amazon</a> <br>
+        <a href="http:www.google.com" tabindex="2">Google</a> <br>
+        <a href="https:www.ebay.com" tabindex="1">Ebay</a>
+    </nav>
+
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor aliquam, consectetur laborum perferendis aperiam maxime quae laboriosam reiciendis cupiditate illo doloribus reprehenderit iusto velit sapiente ipsam distinctio nesciunt amet expedita.</p>
+
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor aliquam, consectetur laborum perferendis aperiam maxime quae laboriosam reiciendis cupiditate illo doloribus reprehenderit iusto velit sapiente ipsam distinctio nesciunt amet expedita.</p>
+
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor aliquam, consectetur laborum perferendis aperiam maxime quae laboriosam reiciendis cupiditate illo doloribus reprehenderit iusto velit sapiente ipsam distinctio nesciunt amet expedita.</p>
+
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor aliquam, consectetur laborum perferendis aperiam maxime quae laboriosam reiciendis cupiditate illo doloribus reprehenderit iusto velit sapiente ipsam distinctio nesciunt amet expedita.</p>
+
+    <p id="skip">This is the main content of the site.</p>
+</body>
+</html>

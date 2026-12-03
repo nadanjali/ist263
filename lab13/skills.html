@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .skip {
+            background-color: lightgrey;
+            padding: 8px;
+            border: 2px solid black;
+            position: absolute; /* positions relative to top left of viewport */
+            left: -999px; /* pushes item off screen */
+            top: 10px;
+            }
+        .skip:focus { /* focus is when its tabbed to */
+                left: 10px;
+            }
+
+        table, th, td {border: 1px solid black;}
+        h1 {text-align: center;}
+    </style>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+            <a href=index.html>Home</a> <span>|</span>
+            <a href= skills.html>Skills</a> <span>|</span>
+            <a href=contact.html>Contact</a>
+    </nav>
+
+    <h1>Technical Skills</h1>
+
+    <a href="#skip" class="skip">Skip to Content</a>
+
+    <p id="skip">During my time at Syracuse University, I have learned mutliple different skills that help me in my professional career. Below is a table of my most relevant capabilities along with how well versed I am in each topic.</p>
+        <table>
+            <caption>Technical Skills</caption>
+            <tr>
+                <td>Catgeory</td>
+                <td>Skill</td>
+                <td>Competency Level</td>
+            </tr>
+            <tr class="evenrow">
+                <td>Coding </td>
+                <td>R</td>
+                <td>Proficient</td>
+            </tr>
+            <tr>
+                <td>Programming</td>
+                <td>SQL</td>
+                <td>Proficient</td>
+            </tr>
+            <tr class="evenrow">
+                <td>Programming</td>
+                <td>HTML</td>
+                <td>Beginner</td>
+            </tr>
+            <tr>
+                <td>Coding</td>
+                <td>Python</td>
+                <td>Proficient</td>
+            </tr>
+            <tr class="evenrow">
+                <td>Operating Systems</td>
+                <td>Windows 10</td>
+                <td>Proficient</td>
+            </tr>
+            <tr>
+                <td>Software</td>
+                <td>Excel</td>
+                <td>Beginner</td>
+            </tr>
+            <tr class="evenrow">
+                <td>Programming</td>
+                <td>Tableu</td>
+                <td>Beginner</td>
+            </tr>
+            <tr>
+                <td>Communication</td>
+                <td>Presentations</td>
+                <td>Proficient</td>
+            </tr>
+            <tr class="evenrow">
+                <td>Programming</td>
+                <td>Power BI</td>
+                <td>Beginner</td>
+            </tr>
+           
+        </table>
+</body>
+</html>

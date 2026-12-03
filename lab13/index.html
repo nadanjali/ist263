@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>"Nadia Kurian - Bio"</title>
+        <link rel="stylesheet" href="styles.css">
+        <style>
+            .skip {
+            background-color: lightgrey;
+            padding: 8px;
+            border: 2px solid black;
+            position: absolute; /* positions relative to top left of viewport */
+            left: -999px; /* pushes item off screen */
+            top: 10px;
+            }
+            .skip:focus { /* focus is when its tabbed to */
+                left: 10px;
+            }
+            .quote {float: right;}
+            .portrait {max-width: 100%;}
+        </style>
+    </head>
+    <body>
+        <nav>
+            <a href=index.html tabindex="1">Home</a> <span>|</span> 
+            <a href= skills.html tabindex="2">Skills</a> <span>|</span>
+            <a href=contact.html tabindex="3">Contact</a>
+        </nav>
+        <header><img class="portrait" src="../images/originalimagelab5.jpg" alt="Photo of Nadia"></header>
+
+        <main>
+        <h1>Nadia Kurian's Biography</h1>
+
+        <a href="#skip" class="skip">Skip to Content</a>
+
+        <p id="skip">
+            My name is Nadia Kurian, and I am currently a fourth-year undergraduate student at Syracuse University. I am studying <strong>Applied Data Analytics at Syracuse's School of Information Studies</strong>, and I am interested in using data science to improve sustainability projects and initiatives.
+        </p> 
+
+        <p>
+            Listening to and performing music has always been one of my favorite hobbies, so last year I combined my interests of music and data analytics to discover patterns in the top performing songs on Spotify over the 2010s decade. I hope to do this more in the future and make a career out of using data science to further research in areas I am passionate about.
+        </p>
+
+        <ul>
+            <li>Python</li>
+            <li>R</li>
+            <li>SQL</li>
+        </ul>
+        
+        <h2>Personal Information</h2>
+        <p>
+            As of late, my favorite hobbies include reading and painting. While I paint, I like to put on series such as Psych or Glee in the background and sometimes invite others to join painting parties as well. I grew up in Long Island, and whenever I return to my parents' house, I make sure to take advantage of the time I have with my full-sized piano there, I as I only have a mini keyboard at my apartment here. 
+        </p>
+        </main>
+        
+        <footer>
+        <hr>
+        <p>&copy; 2020 <span class="quote">"The secret of getting ahead is getting started." - Mark Twain</span></p>
+        
+        </footer>
+    </body>
+</html>
